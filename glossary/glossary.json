@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "language_pair": [
+    "en",
+    "ne"
+  ],
+  "terms": [
+    {
+      "id": "api",
+      "en": "API",
+      "ne": "एपीआई",
+      "definition_en": "An interface through which software components communicate.",
+      "definition_ne": "Software प्रणालीहरूबीच सञ्चार वा कार्य अनुरोध गर्न प्रयोग हुने interface।"
+    },
+    {
+      "id": "authentication",
+      "en": "Authentication",
+      "ne": "प्रमाणीकरण",
+      "definition_en": "The process of establishing an identity.",
+      "definition_ne": "प्रयोगकर्ता वा प्रणालीको पहिचान पुष्टि गर्ने प्रक्रिया।"
+    },
+    {
+      "id": "authorization",
+      "en": "Authorization",
+      "ne": "पहुँच अनुमति",
+      "definition_en": "Determining which actions an identity is allowed to perform.",
+      "definition_ne": "कुन पहिचानले कुन काम गर्न पाउँछ भन्ने निर्धारण गर्ने प्रक्रिया।"
+    },
+    {
+      "id": "branch",
+      "en": "Branch",
+      "ne": "शाखा",
+      "definition_en": "A separate line of development in a version-control repository.",
+      "definition_ne": "Version control मा छुट्टै विकास कार्य अगाडि बढाउने लाइन।"
+    },
+    {
+      "id": "commit",
+      "en": "Commit",
+      "ne": "परिवर्तन अभिलेख",
+      "definition_en": "A recorded snapshot of selected repository changes.",
+      "definition_ne": "Repository मा छानिएका परिवर्तनहरूको अभिलेखित snapshot।"
+    },
+    {
+      "id": "dependency",
+      "en": "Dependency",
+      "ne": "निर्भरता",
+      "definition_en": "Software or a package required by another project.",
+      "definition_ne": "अर्को software वा परियोजना चलाउन आवश्यक पर्ने package वा software।"
+    },
+    {
+      "id": "endpoint",
+      "en": "Endpoint",
+      "ne": "अन्त्यबिन्दु",
+      "definition_en": "A specific address through which an API exposes a resource or operation.",
+      "definition_ne": "API ले resource वा operation उपलब्ध गराउने निश्चित address।"
+    },
+    {
+      "id": "framework",
+      "en": "Framework",
+      "ne": "कार्यढाँचा",
+      "definition_en": "A reusable structure that provides conventions and components for building software.",
+      "definition_ne": "Software निर्माणका लागि पुनःप्रयोग गर्न मिल्ने संरचना र नियमहरूको समूह।"
+    },
+    {
+      "id": "http",
+      "en": "HTTP",
+      "ne": "HTTP",
+      "definition_en": "A protocol used for communication on the web.",
+      "definition_ne": "Web मा request र response आदानप्रदान गर्न प्रयोग हुने protocol।"
+    },
+    {
+      "id": "json",
+      "en": "JSON",
+      "ne": "JSON",
+      "definition_en": "A text-based data interchange format.",
+      "definition_ne": "Data आदानप्रदानका लागि प्रयोग हुने text-based format।"
+    },
+    {
+      "id": "license",
+      "en": "License",
+      "ne": "इजाजतपत्र",
+      "definition_en": "Terms that specify permissions and conditions for using a work.",
+      "definition_ne": "कुनै काम प्रयोग गर्ने अधिकार र सर्त निर्धारण गर्ने अनुमति।"
+    },
+    {
+      "id": "normalization",
+      "en": "Normalization",
+      "ne": "सामान्यीकरण",
+      "definition_en": "A process of converting data into a defined consistent representation.",
+      "definition_ne": "Data लाई निश्चित र एकरूप representation मा रूपान्तरण गर्ने प्रक्रिया।"
+    },
+    {
+      "id": "open-source",
+      "en": "Open Source",
+      "ne": "खुला स्रोत",
+      "definition_en": "Software distributed under a license granting specified rights to use, study, modify and share it.",
+      "definition_ne": "निर्धारित license का सर्तअनुसार प्रयोग, अध्ययन, परिवर्तन र वितरण गर्न सकिने software।"
+    },
+    {
+      "id": "package",
+      "en": "Package",
+      "ne": "प्याकेज",
+      "definition_en": "A distributable unit of software.",
+      "definition_ne": "वितरण वा स्थापना गर्न मिल्ने software को एकाइ।"
+    },
+    {
+      "id": "pull-request",
+      "en": "Pull Request",
+      "ne": "परिवर्तन प्रस्ताव",
+      "definition_en": "A proposal to review and merge changes from one branch into another.",
+      "definition_ne": "एउटा branch का परिवर्तन अर्को branch मा समावेश गर्नुअघि review गर्ने प्रस्ताव।"
+    },
+    {
+      "id": "repository",
+      "en": "Repository",
+      "ne": "भण्डार",
+      "definition_en": "A project storage area containing files and version-control history.",
+      "definition_ne": "Project का file र version-control इतिहास राख्ने स्थान।"
+    },
+    {
+      "id": "rest",
+      "en": "REST",
+      "ne": "REST",
+      "definition_en": "An architectural style for networked software systems.",
+      "definition_ne": "Networked software प्रणाली डिजाइन गर्ने architectural style।"
+    },
+    {
+      "id": "unicode",
+      "en": "Unicode",
+      "ne": "युनिकोड",
+      "definition_en": "A standard for representing characters across writing systems.",
+      "definition_ne": "विभिन्न लिपिका character प्रतिनिधित्व गर्ने standard।"
+    },
+    {
+      "id": "utf-8",
+      "en": "UTF-8",
+      "ne": "UTF-8",
+      "definition_en": "A variable-width encoding for Unicode code points.",
+      "definition_ne": "Unicode code point लाई byte मा encode गर्ने variable-width encoding।"
+    },
+    {
+      "id": "virtual-environment",
+      "en": "Virtual Environment",
+      "ne": "पृथक Python वातावरण",
+      "definition_en": "An isolated Python environment for a project's dependencies.",
+      "definition_ne": "एउटा Python परियोजनाका dependency अलग राख्ने वातावरण।"
+    }
+  ]
+}
