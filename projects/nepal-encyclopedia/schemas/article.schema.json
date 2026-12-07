@@ -1,0 +1,480 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zeroailab.github.io/nepal-encyclopedia/schemas/article.schema.json",
+  "title": "ZERO Nepal Encyclopedia Article",
+  "description": "Canonical metadata contract. Structural validation does not certify factual accuracy or publication rights.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "slug",
+    "title",
+    "division_id",
+    "status",
+    "languages",
+    "summary",
+    "content",
+    "sources",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^zne-[a-z0-9][a-z0-9-]{2,63}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "native_names": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "language",
+          "value"
+        ],
+        "properties": {
+          "language": {
+            "type": "string"
+          },
+          "script": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "division_id": {
+      "type": "string",
+      "enum": [
+        "01-history-civilization",
+        "02-geography-nature",
+        "03-languages-literature",
+        "04-culture-traditions",
+        "05-art-architecture",
+        "06-philosophy-knowledge",
+        "07-agriculture-indigenous-science",
+        "08-politics-governance",
+        "09-science-education",
+        "10-economy-trade",
+        "11-people-biographies",
+        "12-oral-living-heritage"
+      ]
+    },
+    "secondary_division_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "01-history-civilization",
+          "02-geography-nature",
+          "03-languages-literature",
+          "04-culture-traditions",
+          "05-art-architecture",
+          "06-philosophy-knowledge",
+          "07-agriculture-indigenous-science",
+          "08-politics-governance",
+          "09-science-education",
+          "10-economy-trade",
+          "11-people-biographies",
+          "12-oral-living-heritage"
+        ]
+      }
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "draft",
+        "in_review",
+        "published",
+        "needs_update",
+        "archived"
+      ]
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 2
+      }
+    },
+    "summary": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "maxLength": 1000
+      }
+    },
+    "content": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "topics": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "admin_level": {
+            "type": "string"
+          },
+          "gazetteer_id": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "longitude": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "text",
+          "source_ids",
+          "confidence"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "confidence": {
+            "enum": [
+              "well_supported",
+              "supported",
+              "contested",
+              "uncertain"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "title",
+          "publisher",
+          "source_type",
+          "url",
+          "accessed_at",
+          "rights_status"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "creator": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "publication_date": {
+            "type": "string"
+          },
+          "source_type": {
+            "enum": [
+              "book",
+              "journal_article",
+              "archive_record",
+              "government_document",
+              "dataset",
+              "news",
+              "interview",
+              "oral_history",
+              "website",
+              "manuscript",
+              "other"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "citation": {
+            "type": "string"
+          },
+          "accessed_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "rights_status": {
+            "enum": [
+              "public_domain",
+              "open_licence",
+              "permission_granted",
+              "publisher_stated",
+              "restricted",
+              "not_stated",
+              "community_protocol"
+            ]
+          },
+          "licence": {
+            "type": "string"
+          },
+          "permission_notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "contributors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "role"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "author",
+              "translator",
+              "researcher",
+              "reviewer",
+              "community_contributor",
+              "editor"
+            ]
+          },
+          "affiliation": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewer_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_notes": {
+          "type": "string"
+        },
+        "editorial_version": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "community_protocol": {
+      "type": "object",
+      "properties": {
+        "consultation_required": {
+          "type": "boolean"
+        },
+        "consultation_status": {
+          "enum": [
+            "not_required",
+            "pending",
+            "completed",
+            "restricted",
+            "unknown"
+          ]
+        },
+        "consent_record": {
+          "type": "string"
+        },
+        "cultural_sensitivity": {
+          "enum": [
+            "general",
+            "sensitive",
+            "sacred_or_restricted",
+            "unknown"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "media": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "media_id",
+          "media_type",
+          "rights_status"
+        ],
+        "properties": {
+          "media_id": {
+            "type": "string"
+          },
+          "media_type": {
+            "enum": [
+              "image",
+              "audio",
+              "video",
+              "map",
+              "document"
+            ]
+          },
+          "caption": {
+            "type": "string"
+          },
+          "creator": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "rights_status": {
+            "enum": [
+              "public_domain",
+              "open_licence",
+              "permission_granted",
+              "restricted",
+              "not_stated",
+              "community_protocol"
+            ]
+          },
+          "licence": {
+            "type": "string"
+          },
+          "alt_text": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "related_article_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "editorial_notes": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "published"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "claims",
+          "contributors",
+          "review"
+        ],
+        "properties": {
+          "claims": {
+            "minItems": 1
+          },
+          "contributors": {
+            "minItems": 1
+          },
+          "review": {
+            "required": [
+              "reviewed_at",
+              "reviewer_ids"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

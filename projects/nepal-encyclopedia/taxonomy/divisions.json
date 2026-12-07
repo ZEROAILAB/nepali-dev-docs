@@ -1,0 +1,138 @@
+{
+  "taxonomy_version": "1.0.0",
+  "project": "ZERO Nepal Encyclopedia",
+  "divisions": [
+    {
+      "id": "01-history-civilization",
+      "number": 1,
+      "slug": "history-civilization",
+      "name": {
+        "en": "History & Civilization",
+        "ne": "इतिहास र सभ्यता"
+      },
+      "description": "Historical periods, archaeology, political and social history."
+    },
+    {
+      "id": "02-geography-nature",
+      "number": 2,
+      "slug": "geography-nature",
+      "name": {
+        "en": "Geography & Nature",
+        "ne": "भूगोल र प्रकृति"
+      },
+      "description": "Geography, geology, climate, ecosystems and biodiversity."
+    },
+    {
+      "id": "03-languages-literature",
+      "number": 3,
+      "slug": "languages-literature",
+      "name": {
+        "en": "Languages & Literature",
+        "ne": "भाषा र साहित्य"
+      },
+      "description": "Languages, scripts, linguistics, oral and written literature."
+    },
+    {
+      "id": "04-culture-traditions",
+      "number": 4,
+      "slug": "culture-traditions",
+      "name": {
+        "en": "Culture & Traditions",
+        "ne": "संस्कृति र परम्परा"
+      },
+      "description": "Festivals, customs, foodways, music, dance and practices."
+    },
+    {
+      "id": "05-art-architecture",
+      "number": 5,
+      "slug": "art-architecture",
+      "name": {
+        "en": "Art & Architecture",
+        "ne": "कला र वास्तुकला"
+      },
+      "description": "Built heritage, sculpture, painting, crafts and design."
+    },
+    {
+      "id": "06-philosophy-knowledge",
+      "number": 6,
+      "slug": "philosophy-knowledge",
+      "name": {
+        "en": "Philosophy & Knowledge",
+        "ne": "दर्शन र ज्ञान"
+      },
+      "description": "Philosophical traditions, intellectual history and knowledge systems."
+    },
+    {
+      "id": "07-agriculture-indigenous-science",
+      "number": 7,
+      "slug": "agriculture-indigenous-science",
+      "name": {
+        "en": "Agriculture & Indigenous Science",
+        "ne": "कृषि र रैथाने ज्ञान-विज्ञान"
+      },
+      "description": "Farming, water systems, technologies and community knowledge."
+    },
+    {
+      "id": "08-politics-governance",
+      "number": 8,
+      "slug": "politics-governance",
+      "name": {
+        "en": "Politics & Governance",
+        "ne": "राजनीति र शासन"
+      },
+      "description": "Constitutions, institutions, public administration, law and policy."
+    },
+    {
+      "id": "09-science-education",
+      "number": 9,
+      "slug": "science-education",
+      "name": {
+        "en": "Science & Education",
+        "ne": "विज्ञान र शिक्षा"
+      },
+      "description": "Scientific work, education, research and innovation."
+    },
+    {
+      "id": "10-economy-trade",
+      "number": 10,
+      "slug": "economy-trade",
+      "name": {
+        "en": "Economy & Trade",
+        "ne": "अर्थतन्त्र र व्यापार"
+      },
+      "description": "Economic history, commerce, industries, labor and development."
+    },
+    {
+      "id": "11-people-biographies",
+      "number": 11,
+      "slug": "people-biographies",
+      "name": {
+        "en": "People & Biographies",
+        "ne": "व्यक्ति र जीवनी"
+      },
+      "description": "Documented biographies and contributions, with living-person safeguards."
+    },
+    {
+      "id": "12-oral-living-heritage",
+      "number": 12,
+      "slug": "oral-living-heritage",
+      "name": {
+        "en": "Oral & Living Heritage",
+        "ne": "मौखिक र जीवित सम्पदा"
+      },
+      "description": "Community histories, interviews and living knowledge, with consent."
+    }
+  ],
+  "cross_cutting_tags": [
+    "community",
+    "heritage",
+    "research",
+    "education",
+    "environment",
+    "law",
+    "technology",
+    "migration",
+    "diaspora",
+    "conservation"
+  ]
+}
