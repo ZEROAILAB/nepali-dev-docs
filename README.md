@@ -1,4 +1,19 @@
-# Nepali Dev Docs | नेपाली विकास दस्तावेज
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>Nepali Dev Docs | नेपाली विकास दस्तावेज</h1>
+  <p><strong>Bilingual, community-maintained technical documentation for developers in Nepal.</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Developer%20Education-334155?style=for-the-badge" alt="Developer Education"/>
+    <img src="https://img.shields.io/badge/status-community%20project-64748B?style=for-the-badge" alt="community project"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/nepali-dev-docs">Repository</a></p>
+
+</div>
+
+---
 
 **Bilingual, open documentation for developers in Nepal.**
 
