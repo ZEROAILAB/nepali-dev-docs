@@ -62,6 +62,8 @@ nepali-dev-docs/
 
 ## Validate the documentation
 
+The [content pipeline note](docs/content-pipeline.md) describes what the validator checks and where human technical and language review is still required.
+
 Python 3 is required. No third-party packages are needed.
 
 ```bash
